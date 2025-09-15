@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online CMS</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <header>
+        <h1>Online Content Management System</h1>
+    </header>
+    <main class="container">
+        <section id="editor">
+            <h2>Create/ Edit Content</h2>
+            <input type="text" id="titleInput" placeholder="Enter title"/>
+            <textarea id="bodyInput" rows="6" placeholder="Enter Content"></textarea>
+            <button onclick="saveContent()">Save</button>
+        </section>
+        <section id="contentList">
+            <h2>Published Content</h2>
+            <div id="ContentDisplay"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
